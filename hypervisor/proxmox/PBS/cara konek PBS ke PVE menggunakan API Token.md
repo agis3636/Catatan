@@ -127,7 +127,7 @@ Lakukan pengujian dengan menjalankan backup salah satu VM atau CT ke storage `ke
 
 **Catatan keamanan:** Simpan Token Secret dengan aman dan jangan membagikannya. Jika token bocor, token tersebut dapat dihapus dan diganti tanpa harus mengganti password root PBS.
 
-## **Referensi gambar antarmuka**
+---
 
 **Gambar 1 — Menu API Token di PBS**
 
