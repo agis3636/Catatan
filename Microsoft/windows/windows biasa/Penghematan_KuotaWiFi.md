@@ -1,9 +1,6 @@
-# MODUL – PENGHEMATAN KUOTA INTERNET MODEM HUAWEI ORBIT
+# Membatasi penggunaan kuota internet pada perangkat yang terhubung ke modem Orbit agar tidak cepat habis akibat Windows Update, update aplikasi, dan aktivitas otomatis lainnya.
 
-## 1. Tujuan
-Membatasi penggunaan kuota internet pada perangkat yang terhubung ke modem Orbit agar tidak cepat habis akibat Windows Update, update aplikasi, dan aktivitas otomatis lainnya.
-
-## 2. Windows 11
+## 1. Windows 11
 
 ### A. Aktifkan Metered Connection
 1. Buka **Settings**.
@@ -37,7 +34,7 @@ Membatasi penggunaan kuota internet pada perangkat yang terhubung ke modem Orbit
 
 **Fungsi:** Mencegah restart otomatis untuk proses update selama jam aktif. Bukan pengaturan penghemat kuota.
 
-## 3. HP Android
+## 2. HP Android
 
 ### A. Matikan Update Otomatis Play Store
 1. Buka **Google Play Store**.
@@ -58,7 +55,7 @@ Membatasi penggunaan kuota internet pada perangkat yang terhubung ke modem Orbit
 
 **Catatan:** Data Saver umumnya membatasi penggunaan data seluler, bukan Wi-Fi Orbit. Jadi pengaturan ini bukan prioritas untuk menghemat kuota Wi-Fi.
 
-## 4. iPhone
+## 3. iPhone
 
 ### Aktifkan Low Data Mode
 1. Buka **Settings**.
@@ -68,7 +65,7 @@ Membatasi penggunaan kuota internet pada perangkat yang terhubung ke modem Orbit
 
 **Fungsi:** Mengurangi aktivitas data latar belakang dan penggunaan data otomatis.
 
-## 5. Checklist Konfigurasi
+## 4. Checklist Konfigurasi
 
 | Perangkat | Pengaturan | Status |
 |---|---|---|
@@ -79,7 +76,7 @@ Membatasi penggunaan kuota internet pada perangkat yang terhubung ke modem Orbit
 | Android | Data Saver | ON (opsional) |
 | iPhone | Low Data Mode | ON |
 
-## 6. Catatan Penting
+## 5. Catatan Penting
 - Pengaturan ini mengurangi penggunaan kuota, tetapi tidak menjamin seluruh aktivitas internet berhenti.
 - Sinkronisasi OneDrive, Google Drive, backup foto, dan download lainnya juga perlu diperhatikan.
 - Lakukan update Windows dan aplikasi ketika tersedia jaringan internet dengan kuota yang cukup.
